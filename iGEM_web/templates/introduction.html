@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HKJSS_2025_iGEM-Introduction</title>
+    <link rel = "icon" href="/static/iGEM_icon.jpeg"
+          type = "image/jpeg">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class = "header-logo" style="display:flex; align-items:center;">
+                <img src = "/static/iGEM_icon.jpeg" alt="iGEM Logo" >
+                <h1 >HKJSS_2025_iGEM</h1>
+            </div>
+            <nav class = "header-nav" style="display:flex; align-items: center;">
+                <a href = "{{ url_for('home') }}" >Home</a>
+                <a href = "{{ url_for('introduction')}}" class="active">Introduction</a>
+                <a href = "{{ url_for('teams') }}">Teams</a>
+                <a href = "{{ url_for('contact') }}">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="content">
+        <section class="intro-section">
+            <h2>Here is HKJSS 2025 iGEM</h2>
+            <p>Here is Introduction page</p>
+        </section>
+    </div>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background: linear-gradient( to right, #8e68e6, #54c5e3);
+            min-height: 100vh ;
+            margin : 0 ;
+            font-family: sans-serif;
+        }
+
+        header{
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 10px 8px rgba(0,0,0,0.1);
+            padding: 10px 0;
+        }
+
+        .header-container{
+            display: flex ;
+            justify-content: space-between;
+            align-items: center;
+            padding : 0 80px;
+        }
+
+        .header-logo img{
+            width: 50px;
+            height: 50px;
+            border-radius : 8px;
+            margin-right : 15px;
+        }
+
+        .header-logo h1{
+            margin:0;
+            font-size: 18px;
+            color: #515050;
+        }
+
+        .header-nav a{
+            color: #3a3a3a;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 16px;
+            transition: color 0.3s;
+            padding: 5px 0;
+            position: relative;
+        }
+
+        .header-nav a:hover{
+            color: darkturquoise;
+        }
+
+        .header-nav a.active{
+            color: darkturquoise;
+            font-weight: bold;
+        }
+
+        .header-nav a.active::after{
+            content:" ";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width:100%;
+            height: 2px;
+            background-color: darkturquoise;
+        }
+
+        .content{
+            max-width: 2000px;
+            margin: 20px auto;
+            padding: 5px 20px;
+            color: white;
+        }
+
+        .intro-section {
+            background-color: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+        }
+
+        .intro-section h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .intro-section p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+    </style>
+</body>
+</html>
